@@ -1,0 +1,23 @@
+Package: LoGicAl
+Type: Package
+Title: LoGicAl: Local ancestry and genotype calling uncertainty-aware ancestry-specific allele frequency estimation from admixed samples
+Version: 0.1.0
+Authors@R: c(
+    person(
+      "Jiongming", "Wang",
+      email = "jomiwang@umich.edu",
+      role = c("aut", "cre")
+    )
+  )
+Description: Implementing the LoGicAl algorithm for estimating ancestry-specific allele frequencies from admixed samples using a squared iterative method for accelerating EM algorithm, simultaneously adjusting for uncertainty from upstream local ancestry calling and genotype calling. Alternative implementations further leverage phasing information.
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+Imports: 
+    Rcpp (>= 1.1.0),
+    RcppArmadillo,
+    SQUAREM
+LinkingTo: 
+    Rcpp,
+    RcppArmadillo
+RoxygenNote: 7.3.3
